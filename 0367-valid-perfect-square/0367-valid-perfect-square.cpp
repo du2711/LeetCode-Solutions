@@ -4,15 +4,14 @@ public:
         int n=num;
         if(n<0) return false;
         if(n==1||n==0) return true;
-        int low=1,high=num;
+        
+        long long oddNum=1,sum=1;
 
-        while(low<=high){
-            long long mid=low+(high-low)/2;
-            long long sqr=mid*mid;
-
-            if(sqr==num) return true;
-            else if(sqr>num) high=mid-1;
-            else low=mid+1;
+        while(sum<=num){
+            if(sum==num) return true;
+            
+            oddNum+=2;
+            sum+=oddNum;
         }
         return false;
     }
