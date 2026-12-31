@@ -65,6 +65,7 @@ https://leetcode.com/du_1127/
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/du2711/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/du2711/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1927-sum-game](https://github.com/du2711/LeetCode-Solutions/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/du2711/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -204,5 +205,6 @@ https://leetcode.com/du_1127/
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/du2711/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
