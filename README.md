@@ -101,6 +101,7 @@ https://leetcode.com/du_1127/
 | [0035-search-insert-position](https://github.com/du2711/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/du2711/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/du2711/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0229-majority-element-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/du2711/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/du2711/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -121,6 +122,7 @@ https://leetcode.com/du_1127/
 ## Hash Table
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/du2711/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/du2711/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/du2711/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -132,6 +134,7 @@ https://leetcode.com/du_1127/
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/du2711/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/du2711/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/du2711/LeetCode-Solutions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -142,6 +145,7 @@ https://leetcode.com/du_1127/
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/du2711/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/du2711/LeetCode-Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -207,4 +211,8 @@ https://leetcode.com/du_1127/
 | ------- |
 | [0344-reverse-string](https://github.com/du2711/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
