@@ -97,6 +97,7 @@ https://leetcode.com/du_1127/
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/du2711/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/du2711/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/du2711/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/du2711/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
@@ -134,6 +135,7 @@ https://leetcode.com/du_1127/
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/du2711/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0229-majority-element-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/du2711/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/du2711/LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -209,6 +211,7 @@ https://leetcode.com/du_1127/
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/du2711/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0344-reverse-string](https://github.com/du2711/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 ## Boyer–Moore Majority Vote Algorithm
