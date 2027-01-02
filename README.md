@@ -98,6 +98,7 @@ https://leetcode.com/du_1127/
 |  |
 | ------- |
 | [0015-3sum](https://github.com/du2711/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/du2711/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/du2711/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/du2711/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/du2711/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
@@ -212,6 +213,7 @@ https://leetcode.com/du_1127/
 |  |
 | ------- |
 | [0015-3sum](https://github.com/du2711/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/du2711/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0344-reverse-string](https://github.com/du2711/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/du2711/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 ## Boyer–Moore Majority Vote Algorithm
