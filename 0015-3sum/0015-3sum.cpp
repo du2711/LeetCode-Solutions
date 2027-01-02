@@ -3,7 +3,6 @@ public:
     vector<vector<int>> threeSum(vector<int>& nums) {
         vector<vector<int>> ans;
         int n=nums.size();
-        set<vector<int>> st;
         sort(nums.begin(),nums.end());
 
         for(int i=0;i<n;i++){
